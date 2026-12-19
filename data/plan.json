@@ -1,0 +1,753 @@
+{
+ "version": 3,
+ "majLe": "2026-12-19T03:51:03Z",
+ "config": {
+  "titre": "Plan de communication · Activation C1",
+  "piliers": [
+   {
+    "id": "informer",
+    "nom": "Informer",
+    "couleur": "#007E3A"
+   },
+   {
+    "id": "convaincre",
+    "nom": "Convaincre",
+    "couleur": "#1F7A8C"
+   },
+   {
+    "id": "faciliter",
+    "nom": "Faciliter",
+    "couleur": "#7CB342"
+   },
+   {
+    "id": "mobiliser",
+    "nom": "Mobiliser",
+    "couleur": "#E8892B"
+   },
+   {
+    "id": "confirmer",
+    "nom": "Confirmer et rappeler",
+    "couleur": "#A8843F"
+   }
+  ],
+  "canaux": [
+   "Réseaux sociaux",
+   "Pages facebook partenaires régionaux",
+   "Influenceur national (1)",
+   "Influenceurs régionaux (3)",
+   "Groupes facebook (par région)",
+   "Compte TikTok",
+   "Radio national (RNM, Don Bosco)",
+   "Télévision national (TVM, TV+)",
+   "Radios locaux (à identifier)",
+   "Affichages FID, CCI, DRIDSP",
+   "Affichages Communes",
+   "Tam Tam",
+   "Rassemblements Communes",
+   "Permanence chefs lieux",
+   "SMS",
+   "MISS Eager",
+   "Descentes terrain communautés"
+  ],
+  "teams": [
+   "FID et partenaires",
+   "Team com national",
+   "Equipes régionales",
+   "Influenceur",
+   "Ambassadeurs Communes",
+   "Ambassadrices Saramba Manorina"
+  ],
+  "jours": [
+   "Lundi",
+   "Mardi",
+   "Mercredi",
+   "Jeudi",
+   "Vendredi",
+   "Samedi",
+   "Dimanche"
+  ],
+  "boost": [
+   "Oui",
+   "Non",
+   "--"
+  ],
+  "formats": [
+   "Affiches",
+   "Discours public",
+   "LIVE",
+   "SMS",
+   "Spot audio",
+   "Texte + image",
+   "Video"
+  ],
+  "vecteurs": [
+   "Bénéficiaires",
+   "Equipe",
+   "Equipe régionale",
+   "FID et partenaires",
+   "Influenceur",
+   "Influenceurs",
+   "Modèles",
+   "Plateforme SMS",
+   "Regionales"
+  ],
+  "semaines": [
+   "2026-12-14",
+   "2026-12-21",
+   "2027-01-04",
+   "2027-01-11",
+   "2027-01-18",
+   "2027-01-25",
+   "2027-02-01",
+   "2027-02-08",
+   "2027-02-15",
+   "2027-02-22",
+   "2027-03-01",
+   "2027-03-08",
+   "2027-03-15",
+   "2027-03-22",
+   "2027-03-29"
+  ],
+  "devise": "Ar"
+ },
+ "actions": [
+  {
+   "id": "a01",
+   "boost": "Non",
+   "budget": 0,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Texte + image",
+   "jour": "Dimanche",
+   "message": "C'est quoi Saramba Manorina",
+   "nbJours": 4,
+   "observations": "",
+   "ordre": 10,
+   "pilier": "informer",
+   "semaines": [
+    "2026-12-21",
+    "2027-01-25",
+    "2027-03-29"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceur"
+  },
+  {
+   "id": "a02",
+   "boost": "Oui",
+   "budget": 2000000,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Texte + image",
+   "jour": "Dimanche",
+   "message": "Il est facile de s'inscrire sur saramba-manorina.com",
+   "nbJours": 5,
+   "observations": "20 dollars par jour sur  25jours sur la totalité de la campagne, soit 5 publications",
+   "ordre": 20,
+   "pilier": "informer",
+   "semaines": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-02-01",
+    "2027-03-01",
+    "2027-03-29"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceur"
+  },
+  {
+   "id": "a03",
+   "boost": "Oui",
+   "budget": 720000,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Texte + image",
+   "jour": "Mercredi",
+   "message": "Vivez votre parcours sur saramba-manorina.com",
+   "nbJours": 3,
+   "observations": "20 dollars par jours X 9 jours",
+   "ordre": 30,
+   "pilier": "informer",
+   "semaines": [
+    "2027-01-04",
+    "2027-02-08",
+    "2027-03-08"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceur"
+  },
+  {
+   "id": "a04",
+   "boost": "Non",
+   "budget": 0,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Texte + image",
+   "jour": "Vendredi",
+   "message": "Parcours saramba-manorina.com : COPA / Placement",
+   "nbJours": 3,
+   "observations": "",
+   "ordre": 40,
+   "pilier": "informer",
+   "semaines": [
+    "2027-01-18",
+    "2027-02-15",
+    "2027-03-15"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceur"
+  },
+  {
+   "id": "a05",
+   "boost": "Oui",
+   "budget": 600000,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "LIVE",
+   "jour": "Mercredi",
+   "message": "Il est facile de s'inscrire sur saramba-manorina.com / Vivez votre parcours sur saramba-manorina.com",
+   "nbJours": 3,
+   "observations": "200 000Ar X 3 live",
+   "ordre": 50,
+   "pilier": "informer",
+   "semaines": [
+    "2027-01-25",
+    "2027-02-22",
+    "2027-03-22"
+   ],
+   "team": "Team com national",
+   "vecteur": ""
+  },
+  {
+   "id": "a06",
+   "boost": "--",
+   "budget": 1220000,
+   "canal": "Influenceur national (1)",
+   "faites": [],
+   "format": "Video",
+   "jour": "Dimanche",
+   "message": "Vous vous êtes déjà inscrites, allez sur le site saramba-manorina.com",
+   "nbJours": null,
+   "observations": "",
+   "ordre": 60,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-04",
+    "2027-01-11"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceur"
+  },
+  {
+   "id": "a07",
+   "boost": "--",
+   "budget": 1220000,
+   "canal": "Influenceur national (1)",
+   "faites": [],
+   "format": "Video",
+   "jour": "Dimanche",
+   "message": "SM est un projet ouvert à toutes les jeunes filles de 18 à 35 ans dans les 11 régions suivantes : ...\nVoici les avantages\nParlez-en à vos amies et familles",
+   "nbJours": null,
+   "observations": "",
+   "ordre": 70,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-04",
+    "2027-01-11"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceurs"
+  },
+  {
+   "id": "a08",
+   "boost": "",
+   "budget": 3000000,
+   "canal": "Influenceurs régionaux (3)",
+   "faites": [],
+   "format": "Video",
+   "jour": "",
+   "message": "Vous vous êtes déjà inscrites, allez sur le site saramba-manorina.com",
+   "nbJours": null,
+   "observations": "3 influenceurs",
+   "ordre": 80,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-25",
+    "2027-02-01"
+   ],
+   "team": "Team com national",
+   "vecteur": "Influenceurs"
+  },
+  {
+   "id": "a09",
+   "boost": "Oui",
+   "budget": 420000,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Video",
+   "jour": "Vendredi",
+   "message": "Retours et témoignages de bénéficiaires",
+   "nbJours": 5,
+   "observations": "15 Dollars/semaine soit 5jours de 3 dollars  X 7 posts",
+   "ordre": 90,
+   "pilier": "convaincre",
+   "semaines": [
+    "2026-12-21",
+    "2027-01-11",
+    "2027-01-25",
+    "2027-02-08",
+    "2027-02-22",
+    "2027-03-08",
+    "2027-03-22"
+   ],
+   "team": "Ambassadrices Saramba Manorina",
+   "vecteur": "Bénéficiaires"
+  },
+  {
+   "id": "a10",
+   "boost": "Non",
+   "budget": 0,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Video",
+   "jour": "Mardi",
+   "message": "Témoignage d'une entrepreneure qui a réussit",
+   "nbJours": 3,
+   "observations": "",
+   "ordre": 100,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-11",
+    "2027-02-01",
+    "2027-03-01"
+   ],
+   "team": "",
+   "vecteur": "Modèles"
+  },
+  {
+   "id": "a11",
+   "boost": "Non",
+   "budget": 0,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Video",
+   "jour": "Jeudi",
+   "message": "Témoignage d'une professionnelle aboutie",
+   "nbJours": 3,
+   "observations": "",
+   "ordre": 110,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-11",
+    "2027-02-01",
+    "2027-03-01"
+   ],
+   "team": "",
+   "vecteur": "Modèles"
+  },
+  {
+   "id": "a12",
+   "boost": "Non",
+   "budget": 0,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Video",
+   "jour": "Mercredi",
+   "message": "Témoignages équipes régionales",
+   "nbJours": 3,
+   "observations": "",
+   "ordre": 120,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-18",
+    "2027-02-15",
+    "2027-03-15"
+   ],
+   "team": "",
+   "vecteur": "Regionales"
+  },
+  {
+   "id": "a13",
+   "boost": "--",
+   "budget": 3000000,
+   "canal": "Radio national (RNM, Don Bosco)",
+   "faites": [],
+   "format": "Spot audio",
+   "jour": "Mercredi",
+   "message": "SM est un projet ouvert à toutes les jeunes filles de 18 à 35 ans dans les 11 régions suivantes : ...\nVoici les avantages\nParlez-en à vos amies et familles",
+   "nbJours": 4,
+   "observations": "",
+   "ordre": 130,
+   "pilier": "convaincre",
+   "semaines": [
+    "2027-01-11",
+    "2027-01-25",
+    "2027-02-22",
+    "2027-03-29"
+   ],
+   "team": "Equipes régionales",
+   "vecteur": "Regionales"
+  },
+  {
+   "id": "a14",
+   "boost": "Oui",
+   "budget": 200000,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Video",
+   "jour": "Lundi",
+   "message": "Equipes régionales prêtes a vous accuellir",
+   "nbJours": 5,
+   "observations": "10 dollars par semaine /  5 post",
+   "ordre": 140,
+   "pilier": "faciliter",
+   "semaines": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-02-08",
+    "2027-02-22",
+    "2027-03-22"
+   ],
+   "team": "Equipes régionales",
+   "vecteur": "Equipe"
+  },
+  {
+   "id": "a15",
+   "boost": "Oui",
+   "budget": 120000,
+   "canal": "Réseaux sociaux",
+   "faites": [],
+   "format": "Texte + image",
+   "jour": "Lundi",
+   "message": "Localiser les bureaux régionaux",
+   "nbJours": 3,
+   "observations": "10 dollars par semaine /  3 Post",
+   "ordre": 150,
+   "pilier": "faciliter",
+   "semaines": [
+    "2026-12-21",
+    "2027-01-25",
+    "2027-02-15"
+   ],
+   "team": "Team com national",
+   "vecteur": "Equipe"
+  },
+  {
+   "id": "a16",
+   "boost": "Non",
+   "budget": 0,
+   "canal": "Groupes facebook (par région)",
+   "faites": [],
+   "format": "Texte + image",
+   "jour": "Lundi",
+   "message": "Les bénéficiaires peuvent s'entraider dans groupe FB",
+   "nbJours": null,
+   "observations": "Pendant ateliers (semaines du 04/01, 25/01, 08/02)",
+   "ordre": 160,
+   "pilier": "faciliter",
+   "semaines": [
+    "2027-01-04",
+    "2027-01-25",
+    "2027-02-08"
+   ],
+   "team": "Ambassadrices Saramba Manorina",
+   "vecteur": "Equipe régionale"
+  },
+  {
+   "id": "a17",
+   "boost": "--",
+   "budget": 1060000,
+   "canal": "Affichages Communes",
+   "faites": [],
+   "format": "Affiches",
+   "jour": "Mardi",
+   "message": "SM est un projet ouvert à toutes les jeunes filles de 18 à 35 ans dans les 11 régions suivantes : ...\nVoici les avantages\nParlez-en à vos amies et familles",
+   "nbJours": null,
+   "observations": "5000 Ar par affiche (Impression et posage) Soit 2 affiches par commune",
+   "ordre": 170,
+   "pilier": "mobiliser",
+   "semaines": [
+    "2027-01-04",
+    "2027-02-01",
+    "2027-03-01"
+   ],
+   "team": "Ambassadeurs Communes",
+   "vecteur": "Equipe régionale"
+  },
+  {
+   "id": "a18",
+   "boost": "--",
+   "budget": 0,
+   "canal": "Rassemblements Communes",
+   "faites": [],
+   "format": "Discours public",
+   "jour": "Mercredi",
+   "message": "SM est un projet ouvert à toutes les jeunes filles de 18 à 35 ans dans les 11 régions suivantes : ...\nVoici les avantages\nParlez-en à vos amies et familles",
+   "nbJours": 3,
+   "observations": "Budget : néant",
+   "ordre": 180,
+   "pilier": "mobiliser",
+   "semaines": [],
+   "team": "Ambassadeurs Communes",
+   "vecteur": "Equipe régionale"
+  },
+  {
+   "id": "a19",
+   "boost": "--",
+   "budget": 165000,
+   "canal": "Affichages FID, CCI, DRIDSP",
+   "faites": [],
+   "format": "Affiches",
+   "jour": "Mardi",
+   "message": "Vous vous êtes déjà inscrites, allez sur le site saramba-manorina.com",
+   "nbJours": null,
+   "observations": "3 affiches par région/ 5000 Ar par affiche",
+   "ordre": 190,
+   "pilier": "mobiliser",
+   "semaines": [
+    "2027-01-04",
+    "2027-02-01",
+    "2027-03-01"
+   ],
+   "team": "Equipes régionales",
+   "vecteur": "FID et partenaires"
+  },
+  {
+   "id": "a20",
+   "boost": "--",
+   "budget": 1060000,
+   "canal": "Affichages Communes",
+   "faites": [],
+   "format": "Affiches",
+   "jour": "Mardi",
+   "message": "Vous vous êtes déjà inscrites, allez sur le site saramba-manorina.com",
+   "nbJours": null,
+   "observations": "5000 Ar par affiche (Impression et posage) Soit 2 affiches par commune",
+   "ordre": 200,
+   "pilier": "mobiliser",
+   "semaines": [
+    "2027-01-11",
+    "2027-02-08",
+    "2027-03-08"
+   ],
+   "team": "Equipes régionales",
+   "vecteur": "Equipe régionale"
+  },
+  {
+   "id": "a21",
+   "boost": "--",
+   "budget": 2200000,
+   "canal": "Descentes terrain communautés",
+   "faites": [],
+   "format": "Discours public",
+   "jour": "Mercredi",
+   "message": "SM est un projet ouvert à toutes les jeunes filles de 18 à 35 ans dans les 11 régions suivantes : ...\nVoici les avantages\nParlez-en à vos amies et familles",
+   "nbJours": 3,
+   "observations": "Identifier 2 communautés par région",
+   "ordre": 210,
+   "pilier": "mobiliser",
+   "semaines": [
+    "2027-01-25",
+    "2027-02-22",
+    "2027-03-22"
+   ],
+   "team": "Equipes régionales",
+   "vecteur": "Equipe régionale"
+  },
+  {
+   "id": "a22",
+   "boost": "",
+   "budget": null,
+   "canal": "Tam Tam",
+   "faites": [],
+   "format": "Discours public",
+   "jour": "Mercredi",
+   "message": "SM est un projet ouvert à toutes les jeunes filles de 18 à 35 ans dans les 11 régions suivantes : ...\nVoici les avantages\nParlez-en à vos amies et familles",
+   "nbJours": 2,
+   "observations": "Mobilisation via Tam Tam local dans les communes",
+   "ordre": 220,
+   "pilier": "mobiliser",
+   "semaines": [],
+   "team": "Ambassadeurs Communes",
+   "vecteur": "Equipe régionale"
+  },
+  {
+   "id": "a23",
+   "boost": "--",
+   "budget": 0,
+   "canal": "SMS",
+   "faites": [],
+   "format": "SMS",
+   "jour": "Lundi",
+   "message": "Equipes régionales prêtes a vous accuellir : Votre compte n'est pas encore activé ? Passez à la permanence de votre région, l'équipe vous aide",
+   "nbJours": 8,
+   "observations": "ODC",
+   "ordre": 230,
+   "pilier": "confirmer",
+   "semaines": [
+    "2026-12-14",
+    "2027-01-04",
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-15",
+    "2027-03-01",
+    "2027-03-15",
+    "2027-03-29"
+   ],
+   "team": "Team com national",
+   "vecteur": "Plateforme SMS"
+  },
+  {
+   "id": "a24",
+   "boost": "--",
+   "budget": 0,
+   "canal": "SMS",
+   "faites": [],
+   "format": "SMS",
+   "jour": "Vendredi",
+   "message": "Rejoignez votre première formation",
+   "nbJours": 6,
+   "observations": "ODC",
+   "ordre": 240,
+   "pilier": "confirmer",
+   "semaines": [
+    "2027-01-11",
+    "2027-01-25",
+    "2027-02-08",
+    "2027-02-22",
+    "2027-03-08",
+    "2027-03-22"
+   ],
+   "team": "Team com national",
+   "vecteur": "Plateforme SMS"
+  }
+ ],
+ "historique": [
+  {
+   "id": "import-xlsx-20261217",
+   "type": "import",
+   "date": "2026-12-17T15:42:42Z",
+   "auteur": "",
+   "commentaire": "Import du plan depuis le fichier Excel « Plan_de_com_activation_C1_1.xlsx » (24 actions, budget total 16 985 000 Ar)."
+  },
+  {
+   "id": "claude-20261217-a",
+   "type": "proposition",
+   "date": "2026-12-17T15:48:46Z",
+   "auteur": "l’équipe (outil Claude)",
+   "commentaire": "",
+   "changements": [
+    {
+     "type": "modification",
+     "cible": "a02",
+     "resume": "Il est facile de s'inscrire sur saramba-manorina.com",
+     "avant": {
+      "pilier": "informer",
+      "message": "Il est facile de s'inscrire sur saramba-manorina.com",
+      "canal": "Réseaux sociaux",
+      "format": "Texte + image",
+      "vecteur": "Influenceur",
+      "boost": "Oui",
+      "team": "Team com national",
+      "jour": "Dimanche",
+      "nbJours": 5,
+      "budget": 2000000,
+      "observations": "20 dollars par jour X  25jours",
+      "semaines": [
+       "2026-12-14",
+       "2027-01-04",
+       "2027-02-01",
+       "2027-03-01",
+       "2027-03-29"
+      ],
+      "faites": [],
+      "ordre": 20
+     },
+     "apres": {
+      "pilier": "informer",
+      "message": "Il est facile de s'inscrire sur saramba-manorina.com",
+      "canal": "Réseaux sociaux",
+      "format": "Texte + image",
+      "vecteur": "Influenceur",
+      "boost": "Oui",
+      "team": "Team com national",
+      "jour": "Dimanche",
+      "nbJours": 5,
+      "budget": 2000000,
+      "observations": "20 dollars par jour sur  25jours sur la totalité de la campagne, soit 5 publications",
+      "semaines": [
+       "2026-12-14",
+       "2027-01-04",
+       "2027-02-01",
+       "2027-03-01",
+       "2027-03-29"
+      ],
+      "faites": [],
+      "ordre": 20
+     }
+    }
+   ]
+  },
+  {
+   "id": "claude-20261217-b",
+   "type": "proposition",
+   "date": "2026-12-17T15:51:18Z",
+   "auteur": "l’équipe (outil Claude)",
+   "commentaire": "",
+   "changements": [
+    {
+     "type": "modification",
+     "cible": "a01",
+     "resume": "C'est quoi SM",
+     "avant": {
+      "pilier": "informer",
+      "message": "C'est quoi SM",
+      "canal": "Réseaux sociaux",
+      "format": "Texte + image",
+      "vecteur": "Influenceur",
+      "boost": "Non",
+      "team": "Team com national",
+      "jour": "Dimanche",
+      "nbJours": 4,
+      "budget": 0,
+      "observations": "",
+      "semaines": [
+       "2026-12-21",
+       "2027-01-25",
+       "2027-03-29"
+      ],
+      "faites": [],
+      "ordre": 10
+     },
+     "apres": {
+      "pilier": "informer",
+      "message": "C'est quoi Saramba Manorina",
+      "canal": "Réseaux sociaux",
+      "format": "Texte + image",
+      "vecteur": "Influenceur",
+      "boost": "Non",
+      "team": "Team com national",
+      "jour": "Dimanche",
+      "nbJours": 4,
+      "budget": 0,
+      "observations": "",
+      "semaines": [
+       "2026-12-21",
+       "2027-01-25",
+       "2027-03-29"
+      ],
+      "faites": [],
+      "ordre": 10
+     }
+    }
+   ]
+  },
+  {
+   "id": "github-20261219",
+   "type": "import",
+   "date": "2026-12-19T03:51:03Z",
+   "auteur": "",
+   "commentaire": "Passage à la version GitHub : plan repris de l’outil Claude, sans mot de passe. Ouverture en Lecteur ou Administrateur ; chaque modification est confirmée, publiée sur GitHub et restaurable."
+  }
+ ]
+}
