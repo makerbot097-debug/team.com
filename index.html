@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de com Activation C1</title>
+<meta name="claude:search" content="Outil de planning en ligne du plan de communication d'activation C1 du projet Saramba Manorina (EAGER), ouvert en lecteur ou en administrateur. Chronologie hebdomadaire par pilier, vue de la semaine, synthèse avec budget ; chaque modification est confirmée et inscrite dans un historique restaurable, puis publiée sur GitHub. Style vert Eager, sorte de diagramme de Gantt public.">
+<meta name="description" content="Plan de communication Activation C1 · Saramba Manorina">
+<link rel="icon" type="image/png" href="img/eager.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<p id="boot" style="font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;color:#222">Chargement du plan de com…<br><br><small style="color:#666">Si ce message reste affiché, le dossier <b>js</b> n’a pas été trouvé : vérifiez que les dossiers css, data, fonts, img et js sont bien à la racine du dépôt, à côté de index.html.</small></p>
+
+<main id="start" hidden>
+  <div class="art">
+    <span class="k">Saramba Manorina · Communication</span>
+    <div>
+      <h1>Plan de com Activation C1</h1>
+      <p>Chronologie partagée des messages, canaux, équipes et budgets, de décembre à mars.</p>
+    </div>
+    <div class="weeks" aria-hidden="true"></div>
+  </div>
+  <div class="side">
+    <img src="img/eager.png" alt="Eager">
+    <div class="choice">
+      <h3>Lecteur</h3>
+      <p>Consulter le plan, la semaine, la synthèse et l’historique. Aucune modification possible.</p>
+      <button class="btn pri" id="asReader" type="button">Entrer comme lecteur</button>
+    </div>
+    <div class="choice adm">
+      <h3>Administrateur</h3>
+      <p>Modifier le plan. Chaque modification est confirmée, inscrite à l’historique et peut être restaurée.</p>
+      <button class="btn" id="asAdmin" type="button">Entrer comme administrateur</button>
+    </div>
+  </div>
+</main>
+
+<div id="app" hidden>
+<div class="edbar" id="edbar" hidden>
+  <b>Administrateur</b>
+  <span id="edcount"></span>
+  <span class="sp"></span>
+  <button class="btn sm" type="button" id="edlist">Voir la liste</button>
+  <button class="btn sm pri" type="button" id="edsend">Publier</button>
+</div>
+<header class="top">
+  <img src="img/eager.png" alt="Eager">
+  <span class="t">Saramba Manorina · Tronc commun</span>
+  <span class="who" id="maj"></span>
+  <span class="role" id="role"></span>
+  <button class="btn sm" id="logout" type="button">Changer de mode</button>
+</header>
+<section class="band">
+  <div class="in">
+    <div class="row1">
+      <div>
+        <h1 id="ttl">Plan de communication · Activation C1</h1>
+        <div class="sub" id="span"></div>
+      </div>
+      <div class="kpis" id="kpis"></div>
+    </div>
+    <nav class="tabs" aria-label="Vues">
+      <a href="#chronologie" data-v="chronologie">Chronologie</a>
+      <a href="#semaine" data-v="semaine">Semaine</a>
+      <a href="#synthese" data-v="synthese">Synthèse</a>
+      <a href="#historique" data-v="historique">Historique</a>
+    </nav>
+  </div>
+</section>
+
+<div class="wrap">
+  <div id="stat" class="note" hidden></div>
+  <div class="tools" id="tools">
+    <input id="q" type="search" placeholder="Rechercher…" aria-label="Rechercher">
+    <select id="fp" aria-label="Pilier"></select>
+    <select id="fc" aria-label="Canal"></select>
+    <select id="ft" aria-label="Team"></select>
+    <span class="sp"></span>
+    <button class="btn pri ed" id="add" type="button">+ Action</button>
+    <button class="btn ed" id="set" type="button">Paramètres</button>
+    <button class="btn" id="xl" type="button">Exporter Excel</button>
+  </div>
+
+  <section id="v-chronologie" hidden>
+    <div class="legend" id="legend"></div>
+    <div class="gwrap" id="gw"></div>
+  </section>
+
+  <section id="v-semaine" hidden>
+    <div class="wk">
+      <button class="btn" id="wprev" type="button" aria-label="Semaine précédente">‹</button>
+      <h2 id="wlbl"></h2>
+      <button class="btn" id="wnow" type="button">Cette semaine</button>
+      <button class="btn" id="wnext" type="button" aria-label="Semaine suivante">›</button>
+    </div>
+    <div id="days"></div>
+  </section>
+
+  <section id="v-synthese" hidden><div class="syn" id="syn"></div></section>
+
+  <section id="v-historique" hidden>
+    <div id="pending"></div>
+    <div class="gh" id="ghlinks"></div>
+    <div id="hist"></div>
+  </section>
+</div>
+
+<footer class="foot">
+  <img class="c" src="img/consortium.png" alt="Consortium Saramba Manorina">
+  <img class="f" src="img/bailleurs.png" alt="Partenaires institutionnels et bailleurs">
+</footer>
+</div>
+
+<div class="dlg" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dt">
+  <form class="pn" id="dform">
+    <h2 id="dt">Action</h2>
+    <p class="info" id="dinfo"></p>
+    <label>Pilier<select id="f-pilier"></select></label>
+    <label>Message clé<textarea id="f-message" rows="4" required></textarea></label>
+    <div class="two">
+      <label>Canal<input id="f-canal" list="dl-canal"></label>
+      <label>Format<input id="f-format" list="dl-format"></label>
+      <label>Vecteur<input id="f-vecteur" list="dl-vecteur"></label>
+      <label>Boost<select id="f-boost"></select></label>
+      <label>Team<input id="f-team" list="dl-team"></label>
+      <label>Jour recommandé<select id="f-jour"></select></label>
+      <label>Nb jours<input id="f-nb" type="number" min="0" step="1" inputmode="numeric"></label>
+      <label>Budget alloué (Ar)<input id="f-budget" type="number" min="0" step="1000" inputmode="numeric"></label>
+    </div>
+    <div>
+      <label style="margin-bottom:6px">Semaines de diffusion</label>
+      <div class="wchips" id="f-weeks"></div>
+      <p class="hint" id="f-whint">1 clic = prévue · 2 clics = réalisée ✓ · 3 clics = retirée</p>
+    </div>
+    <label>Observations<textarea id="f-obs" rows="3" placeholder="Calcul du budget, lien du visuel, responsable…"></textarea></label>
+    <div class="acts">
+      <button class="btn pri" type="submit" id="dsave">Enregistrer</button>
+      <button class="btn" type="button" id="dclose">Fermer</button>
+      <button class="btn" type="button" id="dundo">Annuler les modifications non publiées</button>
+      <button class="btn" type="button" id="ddup">Dupliquer</button>
+      <button class="btn dng" type="button" id="ddel">Supprimer l’action</button>
+    </div>
+  </form>
+</div>
+<datalist id="dl-canal"></datalist><datalist id="dl-format"></datalist><datalist id="dl-vecteur"></datalist><datalist id="dl-team"></datalist>
+
+<div class="dlg mid" id="confirm" hidden role="alertdialog" aria-modal="true" aria-labelledby="ct">
+  <div class="pn" style="width:min(560px,100%)">
+    <h2 id="ct" style="font-size:24px"></h2>
+    <div id="cm" style="color:var(--mut)"></div>
+    <div class="acts"><button class="btn dng" id="cyes" type="button">Confirmer</button><button class="btn" id="cno" type="button">Annuler</button></div>
+  </div>
+</div>
+
+<div class="dlg" id="settings" hidden role="dialog" aria-modal="true" aria-labelledby="stt">
+  <form class="pn" id="sform">
+    <h2 id="stt">Paramètres</h2>
+    <label>Titre du plan<input id="s-titre"></label>
+    <div><label style="margin-bottom:6px">Piliers</label><div id="s-piliers" style="display:grid;gap:8px"></div>
+      <button class="btn sm" type="button" id="s-addp" style="margin-top:8px">+ Pilier</button></div>
+    <label>Semaines (lundi, une par ligne, JJ/MM/AAAA)<textarea id="s-sem" rows="6"></textarea></label>
+    <p class="hint" id="s-semerr"></p>
+    <div class="two">
+      <label>Canaux (un par ligne)<textarea id="s-canaux" rows="8"></textarea></label>
+      <label>Teams<textarea id="s-teams" rows="8"></textarea></label>
+      <label>Formats<textarea id="s-formats" rows="6"></textarea></label>
+      <label>Vecteurs<textarea id="s-vecteurs" rows="6"></textarea></label>
+    </div>
+    <label>Jours<textarea id="s-jours" rows="4"></textarea></label>
+    <div class="acts"><button class="btn pri" type="submit">Enregistrer</button><button class="btn" type="button" id="sclose">Annuler</button></div>
+  </form>
+</div>
+
+<div class="dlg" id="send" hidden role="dialog" aria-modal="true" aria-labelledby="sdt">
+  <form class="pn" id="sdform">
+    <h2 id="sdt">Publier les modifications</h2>
+    <p class="info">Les modifications confirmées sont visibles sur votre écran. Pour que tout le monde les voie, publiez le fichier du plan sur GitHub.</p>
+    <div id="sdlist"></div>
+    <label>Votre nom (pour l’historique)<input id="sd-nom" autocomplete="name" required></label>
+    <label>Motif (facultatif)<input id="sd-com" placeholder="Ex. : décalage des affiches après l’atelier du 04/01"></label>
+    <ol class="steps">
+      <li><div><p><b>Téléchargez le plan mis à jour.</b> Il contient vos modifications et la ligne d’historique.</p>
+        <button class="btn pri" type="submit" id="sddl">Télécharger plan.json</button></div></li>
+      <li><div id="sdgh"></div></li>
+      <li><div><p><b>C’est en ligne.</b> En une à deux minutes, le site affiche le nouveau plan et l’historique pour tout le monde. La liste « à publier » se vide toute seule.</p></div></li>
+    </ol>
+    <p class="hint">Pas d’accès au dépôt GitHub ? Envoyez le fichier plan.json à la personne qui le gère (e-mail, WhatsApp) : elle le dépose.</p>
+    <div class="acts">
+      <button class="btn" type="button" id="sdclose">Fermer</button>
+    </div>
+  </form>
+</div>
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
